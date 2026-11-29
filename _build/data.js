@@ -21,14 +21,14 @@ const PRODUCTS = [
     summary:
       "Parses HDFC, HDFC Credit Card and IOB statement exports — .txt, .csv and .pdf — into a categorized transaction store, then serves trends, budgets, bills, investments and monthly reports on top of it.",
     status: "shipped",
-    version: "3.1.0",
+    version: "5.0.0",
     platform: "Windows 10/11 · 64-bit",
     repo: `${GH_USER}/BankStatementAnalytics`,
     releases: `${GH_USER}/BankStatementAnalytics/releases/latest`,
     // Where release assets live. Asset names carry the version, so bump
     // `version` and these together. Names, sizes and checksums below are the
     // ones GitHub reports for the published release - do not hand-edit them.
-    assetBase: `${GH_USER}/BankStatementAnalytics/releases/download/v3.1.0`,
+    assetBase: `${GH_USER}/BankStatementAnalytics/releases/download/v5.0.0`,
     cover: "01-overview",
     extraScreenshots: ["18-splits", "19-goals", "20-search"],
     accent: "#4F46E5",
@@ -104,10 +104,48 @@ const PRODUCTS = [
     // Release history with multi-version support. First entry is treated as the latest.
     versions: [
       {
+        "version": "5.0.0",
+        "date": "2026-11-29",
+        "status": "Latest",
+        "isLatest": true,
+        "notesUrl": "https://github.com/arungdev/BankStatementAnalytics/releases/tag/v5.0.0",
+        "assetBase": "https://github.com/arungdev/BankStatementAnalytics/releases/download/v5.0.0",
+        "summary": "Major upgrade from v3.1.0 with the AI Assistant, approved financial attachments, and simpler self-hosted deployment.",
+        "downloads": [
+          {
+            "kind": "primary",
+            "label": "Download for Windows",
+            "sub": "Installer · v5.0.0 · 64-bit",
+            "file": "BankStatementAnalytics-Setup-5.0.0.exe",
+            "size": "67.0 MB",
+            "sha256": "e88f1592ae8570cb3a24dae891bf3c4f79385c86a08f25b7c92281ae8767dfe1",
+            "note": "Installs the app as a Windows service. Administrator rights are required."
+          },
+          {
+            "kind": "secondary",
+            "label": "Portable build",
+            "sub": "ZIP · v5.0.0 · no installer",
+            "file": "BankStatementAnalytics-Portable-5.0.0.zip",
+            "size": "105.2 MB",
+            "sha256": "d14cba0b7170f13197b202875e93e848f68b0b05270f1db9269daa93c439c716",
+            "note": "Extract the ZIP and run the application directly."
+          },
+          {
+            "kind": "cloud",
+            "label": "Cloud deployment",
+            "sub": "ZIP · v5.0.0 · Ubuntu",
+            "file": "BankStatementAnalytics-Cloud-5.0.0.zip",
+            "size": "49.5 KB",
+            "sha256": "db5b52089f47c75d7687f2cf35bae35b383b102325959573fb3ea08c397138f5",
+            "note": "Includes setup and update tools for the published Docker image."
+          }
+        ]
+      },
+      {
         version: "3.1.0",
         date: "2026-10-11",
-        status: "Latest",
-        isLatest: true,
+        status: "Previous",
+
         notesUrl: `${GH_USER}/BankStatementAnalytics/releases/tag/v3.1.0`,
         assetBase: `${GH_USER}/BankStatementAnalytics/releases/download/v3.1.0`,
         summary:

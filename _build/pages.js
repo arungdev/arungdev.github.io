@@ -182,9 +182,9 @@ const CHANGELOG = {
   releases: [
     {
       version: '5.0.0',
-      status: 'Docker available',
+      status: 'Current',
       title: 'AI Assistant and simpler deployment',
-      summary: 'A major update after v3.1.0. The Docker image is published, and Windows downloads are still listed under v3.1.0.',
+      summary: 'A major update after v3.1.0. Windows packages and the Docker image are available.',
       groups: [
         ['AI Assistant', ['Ask questions about your accounts, save chats, and review suggestions for transactions and merchants.',
           'Preview financial data and inspect the redacted JSON before approving an attachment for Gemini.']],
@@ -193,7 +193,7 @@ const CHANGELOG = {
     },
     {
       version: '3.1.0',
-      status: 'Current',
+      status: 'Previous',
       title: 'Import Reliability, Data Protection & Performance Optimizations',
       summary: 'Reliability and hardening release introducing account-scoped duplicate statement detection, atomic persistence, encrypted PDF password storage via ASP.NET Data Protection, import discrepancy warnings, scoped global search navigation fixes, and frontend pagination and request handling optimizations.',
       groups: [

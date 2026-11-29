@@ -847,10 +847,10 @@ ${items.map(i => `            <li>${esc(i)}</li>`).join('\n')}
           </ul>
         </div>`).join('\n')}
         <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem">
-          ${product.dockerRelease?.version === r.version ? `<a class="btn btn-primary" href="${esc(product.dockerRelease.url)}">View Docker image</a>` : `
+          ${product.dockerRelease?.version === r.version ? `<a class="btn btn-primary" href="${esc(product.dockerRelease.url)}">View Docker image</a>` : ''}
           <a class="btn btn-primary" href="${downloadHref}"${downloadAttrs}>${DL_ICON}Download Setup (v${esc(r.version)})</a>
 ${portableHref ? `<a class="btn btn-ghost" href="${portableHref}"${portableAttrs}>${DL_ICON}Portable (.zip)</a>` : ''}
-          <a class="btn btn-ghost" href="${product.repo}/releases/tag/v${esc(r.version)}">Release notes</a>`}
+          <a class="btn btn-ghost" href="${product.repo}/releases/tag/v${esc(r.version)}">Release notes</a>
         </div>
       </article>`;
   }).join('\n\n');
