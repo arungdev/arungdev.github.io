@@ -178,8 +178,19 @@ const CHANGELOG = {
   slug: 'changelog',
   eyebrow: 'Releases',
   title: 'What shipped, and when',
-  lede: 'Every release of Bank Statement Analytics. Downloads live on the GitHub releases page.',
+  lede: 'Release highlights and links for Windows and Docker.',
   releases: [
+    {
+      version: '5.0.0',
+      status: 'Docker available',
+      title: 'AI Assistant and simpler deployment',
+      summary: 'A major update after v3.1.0. The Docker image is published, and Windows downloads are still listed under v3.1.0.',
+      groups: [
+        ['AI Assistant', ['Ask questions about your accounts, save chats, and review suggestions for transactions and merchants.',
+          'Preview financial data and inspect the redacted JSON before approving an attachment for Gemini.']],
+        ['Deployment', ['Use one Windows source launcher for build and server tools. Docker builds reuse dependency downloads.']],
+      ],
+    },
     {
       version: '3.1.0',
       status: 'Current',

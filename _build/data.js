@@ -9,7 +9,7 @@ const OWNER = {
   handle: "arungdev",
   kicker: "Free · Self-hosted · Windows",
   blurb:
-    "I build self-hosted Windows desktop software — applications that install and run entirely on your own machine, with no account to create and no data leaving it.",
+    "I build self-hosted software that puts you in control of where your data lives and which services you connect.",
 };
 
 const PRODUCTS = [
@@ -32,6 +32,12 @@ const PRODUCTS = [
     cover: "01-overview",
     extraScreenshots: ["18-splits", "19-goals", "20-search"],
     accent: "#4F46E5",
+    dockerRelease: {
+      version: "5.0.0",
+      tag: "arungs125/bankstatementanalytics:5.0.0",
+      url: "https://hub.docker.com/r/arungs125/bankstatementanalytics/tags?name=5.0.0",
+      summary: "A major update with Ask AI across the app, saved chats, financial summaries, and reviewable category suggestions.",
+    },
 
     // The three-step story most product sites lead with, told once.
     howItWorks: [
@@ -66,8 +72,8 @@ const PRODUCTS = [
       ],
       [
         "home",
-        "Nothing is uploaded",
-        "The database and your statements sit in a folder beside the program. Unplug the network and it behaves identically.",
+        "Optional AI sharing",
+        "With Gemini connected, financial attachments are previewed and sent only after you approve them.",
       ],
       [
         "code",
@@ -82,8 +88,8 @@ const PRODUCTS = [
         "No screen-scraping, no bank credentials, no third-party aggregator. Export a statement from net banking and drop it in.",
       ],
       [
-        "Everything stays on your machine",
-        "The app, the database and the statements all live on your own PC. Nothing is uploaded anywhere.",
+        "Self-hosted data",
+        "Keep your database on your own machine or server. Optional AI features use the Gemini project you connect.",
       ],
       [
         "Understands credit cards properly",

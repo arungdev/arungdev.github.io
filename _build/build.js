@@ -192,7 +192,7 @@ function siteFooter(depth) {
     </div>
     <div class="foot-base">
       <p>© ${new Date().getFullYear()} ${esc(OWNER.name)}</p>
-      <p>Runs on your machine. Nothing is uploaded.</p>
+      <p>Runs on your machine or server. You choose whether to connect AI.</p>
     </div>
   </div>
 </footer>`;
@@ -435,7 +435,7 @@ ${siteHeader(0, 'products')}
       <header class="section-head" data-reveal>
         <p class="eyebrow">Products</p>
         <h2 class="display-2">What's available today</h2>
-        <p class="lede">Each one installs and runs locally. No accounts, no subscriptions, no data leaving your PC.</p>
+        <p class="lede">Self-host the app and choose which optional services you connect.</p>
       </header>
       <div class="product-grid">
 ${cards}
@@ -697,6 +697,12 @@ ${reqs}
       </p>
 
 ${versionsSection}
+      ${p.dockerRelease ? `<article class="version-card" id="docker-release" data-reveal>
+        <h3>v${esc(p.dockerRelease.version)} on Docker Hub</h3>
+        <p>${esc(p.dockerRelease.summary)}</p>
+        <p><code>docker pull ${esc(p.dockerRelease.tag)}</code></p>
+        <a class="btn btn-primary" href="${esc(p.dockerRelease.url)}">View Docker image</a>
+      </article>` : ''}
     </div>
   </section>
 
@@ -841,9 +847,10 @@ ${items.map(i => `            <li>${esc(i)}</li>`).join('\n')}
           </ul>
         </div>`).join('\n')}
         <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem">
+          ${product.dockerRelease?.version === r.version ? `<a class="btn btn-primary" href="${esc(product.dockerRelease.url)}">View Docker image</a>` : `
           <a class="btn btn-primary" href="${downloadHref}"${downloadAttrs}>${DL_ICON}Download Setup (v${esc(r.version)})</a>
-          ${portableHref ? `<a class="btn btn-ghost" href="${portableHref}"${portableAttrs}>${DL_ICON}Portable (.zip)</a>` : ''}
-          <a class="btn btn-ghost" href="${product.repo}/releases/tag/v${esc(r.version)}">Release notes</a>
+${portableHref ? `<a class="btn btn-ghost" href="${portableHref}"${portableAttrs}>${DL_ICON}Portable (.zip)</a>` : ''}
+          <a class="btn btn-ghost" href="${product.repo}/releases/tag/v${esc(r.version)}">Release notes</a>`}
         </div>
       </article>`;
   }).join('\n\n');
